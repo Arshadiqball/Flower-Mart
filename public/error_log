@@ -1,0 +1,5 @@
+[09-Sep-2025 06:46:01 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/flower_mart/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/flower_mart/public/index.php on line 34
+[09-Sep-2025 06:46:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/flower_mart/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/dxbitprojects/public_html/flower_mart/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/flower_mart/public/index.php on line 34
